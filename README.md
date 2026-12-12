@@ -49,6 +49,10 @@ Ham kayıtlar: `once/events.json`, `sonra/events.json`; her adımın APT çıkt�
 08. adımda 07'den kalan paketin temiz sürümle onarılmasını bekliyordum. APT bu
 durumda kendi hatasını verdi; sonuç olduğu gibi kaydedildi.
 
+`sonra/events.json` içinde 09. adımın `mesaj` alanı "Tamamlanamadı !" görünür. Bu,
+08. adımdan kalan ve o anda ekranda olmayan etiketin metnidir; gösterilen sayfa
+`done`, yani başarı sayfasıdır (`sonra/09-son-kaldirma-masaustu.png`).
+
 ## Yardımcı testleri
 
 `tests/actions_exit_code.py` yardımcının çıkış kodlarını sınar. APT çağrısı ve
