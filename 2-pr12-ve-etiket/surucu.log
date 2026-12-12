@@ -1,0 +1,198 @@
+GÖZCÜ başladı (kalp 5s, hata=ölümcül)
+AŞAMA pencere-acilisi (sınır 90s) t=0
+LAB {"event": "ortam", "time": 1797114991.8, "kip": "2-pr12-ve-etiket", "paket": "0.7.1+etiket1", "actions_sha256": "c940e86f303f4a96479c4b8d3f9abc3e78c7bc7f694d0ba83bb76c0d342ce32e", "mainwindow_sha256": "fe2ebf0121ca8ec97f53a7adc08f2122da92a1513b8e3549567c2beeca320387", "baslangic": "pardus-pi-overlap-test=in |"}
+KALP t=5 aşama=pencere-acilisi bekleme=5/90
+'Homepage'
+'Installed-Size'
+AŞAMA 01-kurulum (sınır 300s) t=7
+LAB {"event": "basliyor", "time": 1797114994.6, "adim": "01-kurulum", "dosya": "clean_1.0.deb", "dugme": "button1", "dugme1": "Yükle", "dpkg": "pardus-pi-overlap-test=in |"}
+debianpackage = /home/pardus/pi-lab/paketler/clean_1.0.deb
+Installing Button Clicked
+
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+
+
+KALP t=10 aşama=01-kurulum bekleme=3/300
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+
+dlstatus:1:100.0000:Alınan dosya: 1 / 1
+
+pmstatus:dpkg-exec:0.0000:dpkg çalıştırılıyor
+
+KALP t=15 aşama=01-kurulum bekleme=8/300
+pmstatus:pardus-pi-result-test:0.0000:pardus-pi-result-test (amd64) hazırlanıyor
+
+pmstatus:pardus-pi-result-test:20.0000:pardus-pi-result-test (amd64) paketi açılıyor
+
+pmstatus:pardus-pi-result-test:40.0000:pardus-pi-result-test (amd64) kuruluyor
+
+pmstatus:dpkg-exec:40.0000:dpkg çalıştırılıyor
+
+pmstatus:pardus-pi-result-test:40.0000:pardus-pi-result-test (amd64) paketini yapılandırmaya hazırlanılıyor
+
+pmstatus:pardus-pi-result-test:60.0000:pardus-pi-result-test (amd64) yapılandırılıyor
+
+pmstatus:pardus-pi-result-test:80.0000:pardus-pi-result-test (amd64) kuruldu
+
+Done. exit code: 0
+KALP t=20 aşama=01-kurulum bekleme=13/300
+LAB {"event": "bitti", "time": 1797115007.64, "adim": "01-kurulum", "wait_status": 0, "yardimci_cikis_kodu": 0, "sayfa": "done", "mesaj": "", "basari_bildirimi": true, "dugme1": "Tekrar Yükle", "dugme2_etkin": true, "kurulu_surum_etiketi": "1.0", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+KALP t=26 aşama=01-kurulum bekleme=18/300
+'Homepage'
+'Installed-Size'
+AŞAMA 02-dosya-cakismasi (sınır 300s) t=29
+LAB {"event": "basliyor", "time": 1797115016.12, "adim": "02-dosya-cakismasi", "dosya": "overlap_1.0.deb", "dugme": "button1", "dugme1": "Yükle", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+debianpackage = /home/pardus/pi-lab/paketler/overlap_1.0.deb
+Installing Button Clicked
+
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+
+
+KALP t=31 aşama=02-dosya-cakismasi bekleme=2/300
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+
+dlstatus:1:100.0000:Alınan dosya: 1 / 1
+
+pmstatus:dpkg-exec:0.0000:dpkg çalıştırılıyor
+
+KALP t=36 aşama=02-dosya-cakismasi bekleme=7/300
+pmstatus:pardus-pi-overlap-test:0.0000:pardus-pi-overlap-test (amd64) hazırlanıyor
+
+pmstatus:pardus-pi-overlap-test:20.0000:pardus-pi-overlap-test (amd64) paketi açılıyor
+
+pmerror:/home/pardus/pi-lab/paketler/overlap_1.0.deb:20.0000:trying to overwrite '/usr/share/pardus-pi-result-test/marker', which is also in package pardus-pi-result-test (1.0)
+
+Error: Sub-process /usr/bin/dpkg returned an error code (1)
+
+Done. exit code: 25600
+KALP t=41 aşama=02-dosya-cakismasi bekleme=12/300
+LAB {"event": "bitti", "time": 1797115027.89, "adim": "02-dosya-cakismasi", "wait_status": 25600, "yardimci_cikis_kodu": 100, "sayfa": "doneinfo", "mesaj": "Tamamlanamadı !", "basari_bildirimi": false, "dugme1": "Yükle", "dugme2_etkin": false, "kurulu_surum_etiketi": "Yüklü değil", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+KALP t=46 aşama=02-dosya-cakismasi bekleme=17/300
+'Homepage'
+'Installed-Size'
+AŞAMA 03-indirme-hatasi (sınır 300s) t=48
+LAB {"event": "basliyor", "time": 1797115035.1, "adim": "03-indirme-hatasi", "dosya": "needs-net_1.0.deb", "dugme": "button1", "dugme1": "Yükle", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+debianpackage = /home/pardus/pi-lab/paketler/needs-net_1.0.deb
+Installing Button Clicked
+
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+
+
+KALP t=51 aşama=03-indirme-hatasi bekleme=3/300
+dlstatus:1:0.0000:Alınan dosya: 1 / 2
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+KALP t=56 aşama=03-indirme-hatasi bekleme=8/300
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 28 sn. kaldı)
+
+Error: http://depo.pardus.org.tr/pardus/pool/main/h/hello/hello_2.10-5_amd64.deb alınamadı Bağlanılamadı depo.pardus.org.tr:http:
+
+connection error
+Error: Bazı arşivler alınamıyor, apt-get update'i çalıştırmayı ya da --fix-missing seçeneğini ekleyerek düzeltmeyi deneyin.
+
+Done. exit code: 25600
+KALP t=61 aşama=03-indirme-hatasi bekleme=13/300
+LAB {"event": "bitti", "time": 1797115049.44, "adim": "03-indirme-hatasi", "wait_status": 25600, "yardimci_cikis_kodu": 100, "sayfa": "doneinfo", "mesaj": "Bağlantı Hatası !", "basari_bildirimi": false, "dugme1": "Yükle", "dugme2_etkin": false, "kurulu_surum_etiketi": "Yüklü değil", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+KALP t=66 aşama=03-indirme-hatasi bekleme=19/300
+'Homepage'
+'Installed-Size'
+AŞAMA 04-kaldirma (sınır 300s) t=70
+LAB {"event": "basliyor", "time": 1797115057.57, "adim": "04-kaldirma", "dosya": "clean_1.0.deb", "dugme": "button2", "dugme1": "Tekrar Yükle", "dpkg": "ii |1.0, pardus-pi-overlap-test=in |"}
+Uninstalling Button Clicked
+
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+
+
+KALP t=72 aşama=04-kaldirma bekleme=1/300
+pmstatus:dpkg-exec:0.0000:dpkg çalıştırılıyor
+
+pmstatus:pardus-pi-result-test:0.0000:pardus-pi-result-test (amd64) paketinin kaldırılmasına hazırlanılıyor
+
+pmstatus:pardus-pi-result-test:20.0000:pardus-pi-result-test (amd64) kaldırılıyor
+
+pmstatus:pardus-pi-result-test:40.0000:pardus-pi-result-test (amd64) kaldırılıyor
+
+pmstatus:pardus-pi-result-test:60.0000:pardus-pi-result-test (amd64) tamamen kaldırılıyor
+
+pmstatus:pardus-pi-result-test:80.0000:pardus-pi-result-test (amd64) tamamen kaldırıldı
+
+pmstatus:dpkg-exec:80.0000:dpkg çalıştırılıyor
+
+pmstatus:dpkg-exec:80.0000:dpkg çalıştırılıyor
+
+KALP t=77 aşama=04-kaldirma bekleme=6/300
+Done. exit code: 0
+LAB {"event": "bitti", "time": 1797115067.56, "adim": "04-kaldirma", "wait_status": 0, "yardimci_cikis_kodu": 0, "sayfa": "done", "mesaj": "", "basari_bildirimi": true, "dugme1": "Yükle", "dugme2_etkin": false, "kurulu_surum_etiketi": "Yüklü değil", "dpkg": "pardus-pi-overlap-test=in |"}
+KALP t=82 aşama=04-kaldirma bekleme=11/300
+LAB {"event": "tamam", "time": 1797115070.59}

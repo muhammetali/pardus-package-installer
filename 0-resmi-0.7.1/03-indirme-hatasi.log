@@ -1,0 +1,62 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Paket listeleri okunuyor...
+Bağımlılık ağacı oluşturuluyor...
+Durum bilgisi okunuyor...
+Aşağıdaki paketler otomatik olarak kurulmuş ve artık bu paketlere gerek duyulmuyor:
+  liborcus-0.18-0  liborcus-parser-0.18-0  python3-pyroute2
+Bu paketleri kaldırmak için 'apt autoremove' komutunu kullanın.
+
+Installing:
+  pardus-pi-netdep-test
+
+Installing dependencies:
+  hello
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 2
+Summary:
+dlstatus:1:0.0000:Alınan dosya: 1 / 2
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 0
+  Download size: 53,2 kB / 54,1 kB
+  Space needed: 287 kB / 32,3 GB available
+
+İndir: 1 /home/pardus/pi-lab/paketler/needs-net_1.0.deb pardus-pi-netdep-test all 1.0 [840 B]
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+Yoksay:2 http://depo.pardus.org.tr/pardus yirmibes-deb/main amd64 hello amd64 2.10-5
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+Yoksay:2 http://depo.pardus.org.tr/pardus yirmibes-deb/main amd64 hello amd64 2.10-5
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+Yoksay:2 http://depo.pardus.org.tr/pardus yirmibes-deb/main amd64 hello amd64 2.10-5
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+Hata:  2 http://depo.pardus.org.tr/pardus yirmibes-deb/main amd64 hello amd64 2.10-5
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+  Adrese bağlanılamadı: depo.pardus.org.tr:80 (193.140.72.21). - connect (111: Bağlantı reddedildi)
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+  Bağlanılamadı depo.pardus.org.tr:http:
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+dlstatus:2:11.2429:Alınan dosya: 2 / 2 (6 dk. 37 sn. kaldı)
+Error: http://depo.pardus.org.tr/pardus/pool/main/h/hello/hello_2.10-5_amd64.deb alınamadı Bağlanılamadı depo.pardus.org.tr:http:
+Error: Bazı arşivler alınamıyor, apt-get update'i çalıştırmayı ya da --fix-missing seçeneğini ekleyerek düzeltmeyi deneyin.

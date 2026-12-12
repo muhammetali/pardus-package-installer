@@ -1,0 +1,18 @@
+== paket
+pardus-package-installer	0.7.1
+== dpkg -V (boş = temiz)
+== sha256
+9c50435c227bb1678f4a1df3ad525a1031d2ae19223cea86f90f4961f0d91c3c  /usr/share/pardus/pardus-package-installer/src/Actions.py
+d32f387640dd295e3bf33ab42159c89676a8cf5e4c34fcebd4bc99a7dac8b9a7  /usr/share/pardus/pardus-package-installer/src/MainWindow.py
+== test paketleri
+dpkg-query: pardus-pi-result-test ile eşleşen bir paket bulunamadı
+dpkg-query: pardus-pi-netdep-test ile eşleşen bir paket bulunamadı
+dpkg-query: hello ile eşleşen bir paket bulunamadı
+pardus-pi-overlap-test in 
+== dpkg --audit (boş = temiz)
+== apt-get check
+Durum bilgisi okunuyor...
+== polkit kuralları
+== nft tabloları
+== depo erişimi
+302

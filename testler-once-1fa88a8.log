@@ -1,0 +1,23 @@
+test_dpkg_lock_message_is_unchanged (__main__.ErrorLabelTests.test_dpkg_lock_message_is_unchanged) ... /home/pardus/pi-lab/src-yamali/pardus-package-installer/src/MainWindow.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/home/pardus/pi-lab/src-yamali/pardus-package-installer/src/__version__' mode='r' encoding='UTF-8'>
+  version = open(os.path.dirname(os.path.abspath(__file__)) + "/__version__").readline()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_failed_download_is_a_connection_error (__main__.ErrorLabelTests.test_failed_download_is_a_connection_error) ... ok
+test_local_archive_error_is_not_a_connection_error (__main__.ErrorLabelTests.test_local_archive_error_is_not_a_connection_error) ... FAIL
+
+======================================================================
+FAIL: test_local_archive_error_is_not_a_connection_error (__main__.ErrorLabelTests.test_local_archive_error_is_not_a_connection_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/pardus/pi-lab/pi-error-label-test.py", line 89, in test_local_archive_error_is_not_a_connection_error
+    self.assertEqual(self.finish(UNPACK_ERROR, APT_FAILED), module._("Not Completed !"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Bağlantı Hatası !' != 'Tamamlanamadı !'
+- Bağlantı Hatası !
++ Tamamlanamadı !
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.405s
+
+FAILED (failures=1)

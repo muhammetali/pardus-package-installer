@@ -1,0 +1,34 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Paket listeleri okunuyor...
+Bağımlılık ağacı oluşturuluyor...
+Durum bilgisi okunuyor...
+Aşağıdaki paketler otomatik olarak kurulmuş ve artık bu paketlere gerek duyulmuyor:
+  liborcus-0.18-0  liborcus-parser-0.18-0  python3-pyroute2
+Bu paketleri kaldırmak için 'apt autoremove' komutunu kullanın.
+
+Installing:
+  pardus-pi-overlap-test
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+Summary:
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 0
+  Download size: 0 B / 836 B
+  Space needed: 0 B / 32,4 GB available
+
+İndir: 1 /home/pardus/pi-lab/paketler/overlap_1.0.deb pardus-pi-overlap-test all 1.0 [836 B]
+dlstatus:1:100.0000:Alınan dosya: 1 / 1
+pmstatus:dpkg-exec:0.0000:dpkg çalıştırılıyor
+(Veritabanı okunuyor ... (Veritabanı okunuyor ... 5%(Veritabanı okunuyor ... 10%(Veritabanı okunuyor ... 15%(Veritabanı okunuyor ... 20%(Veritabanı okunuyor ... 25%(Veritabanı okunuyor ... 30%(Veritabanı okunuyor ... 35%(Veritabanı okunuyor ... 40%(Veritabanı okunuyor ... 45%(Veritabanı okunuyor ... 50%(Veritabanı okunuyor ... 55%(Veritabanı okunuyor ... 60%(Veritabanı okunuyor ... 65%(Veritabanı okunuyor ... 70%(Veritabanı okunuyor ... 75%(Veritabanı okunuyor ... 80%(Veritabanı okunuyor ... 85%(Veritabanı okunuyor ... 90%(Veritabanı okunuyor ... 95%(Veritabanı okunuyor ... 100%(Veritabanı okunuyor ... 136742 dosya veya dizin kurulu durumda.)
+Paket açılacak: .../paketler/overlap_1.0.deb ...
+pmstatus:pardus-pi-overlap-test:0.0000:pardus-pi-overlap-test (amd64) hazırlanıyor
+pmstatus:pardus-pi-overlap-test:20.0000:pardus-pi-overlap-test (amd64) paketi açılıyor
+Paket açılıyor: pardus-pi-overlap-test (1.0) ...
+dpkg: /home/pardus/pi-lab/paketler/overlap_1.0.deb arşivi işlenirken sorun yaşandı (--unpack):
+ trying to overwrite '/usr/share/pardus-pi-result-test/marker', which is also in package pardus-pi-result-test (1.0)
+pmerror:/home/pardus/pi-lab/paketler/overlap_1.0.deb:20.0000:trying to overwrite '/usr/share/pardus-pi-result-test/marker', which is also in package pardus-pi-result-test (1.0)
+İşleme sırasında hatalarla karşılaşıldı:
+ /home/pardus/pi-lab/paketler/overlap_1.0.deb
+Error: Sub-process /usr/bin/dpkg returned an error code (1)
