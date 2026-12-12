@@ -1,6 +1,6 @@
 # Paket Kurucu: yerel paket hatasının "Bağlantı Hatası" görünmesi — kanıtlar
 
-`fix/connection-error-label` dalı için ölçümler. Bu dal yalnız kanıt taşır.
+[pardus-package-installer#17](https://github.com/pardus/pardus-package-installer/pull/17) için ölçümler. Bu dal yalnız kanıt taşır.
 
 ## Ortam
 
