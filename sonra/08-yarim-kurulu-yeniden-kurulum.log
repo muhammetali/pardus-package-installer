@@ -1,0 +1,16 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Paket listeleri okunuyor...
+Bağımlılık ağacı oluşturuluyor...
+Durum bilgisi okunuyor...
+Aşağıdaki paketler otomatik olarak kurulmuş ve artık bu paketlere gerek duyulmuyor:
+  liborcus-0.18-0  liborcus-parser-0.18-0  python3-pyroute2
+Bu paketleri kaldırmak için 'apt autoremove' komutunu kullanın.
+
+Summary:
+Error: Internal Error, No file name for pardus-pi-result-test:amd64
+  Upgrading: 0, Installing: 0, Reinstalling: 1, Removing: 0, Not Upgrading: 0
+  1 paket tam olarak kurulmayacak ya da kaldırılmayacak.
+  Space needed: 0 B / 32,4 GB available
+

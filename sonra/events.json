@@ -1,0 +1,222 @@
+[
+ {
+  "event": "ortam",
+  "time": 1797110571.11,
+  "kip": "after",
+  "paket": "0.7.1+exitcode1",
+  "actions_sha256": "c940e86f303f4a96479c4b8d3f9abc3e78c7bc7f694d0ba83bb76c0d342ce32e",
+  "mainwindow_sha256": "d32f387640dd295e3bf33ab42159c89676a8cf5e4c34fcebd4bc99a7dac8b9a7",
+  "baslangic": "kurulu-degil"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110575.21,
+  "adim": "01-kurulum",
+  "dosya": "refuse-remove_1.0.deb",
+  "dugme": "button1",
+  "dugme1": "Yükle",
+  "dpkg": "kurulu-degil"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110592.06,
+  "adim": "01-kurulum",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "",
+  "basari_bildirimi": true,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110595.36,
+  "adim": "02-basarisiz-kaldirma",
+  "dosya": null,
+  "dugme": "button2",
+  "dugme1": "Tekrar Yükle",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110610.38,
+  "adim": "02-basarisiz-kaldirma",
+  "wait_status": 25600,
+  "yardimci_cikis_kodu": 100,
+  "sayfa": "doneinfo",
+  "mesaj": "Tamamlanamadı !",
+  "basari_bildirimi": false,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110620.0,
+  "adim": "03-yeniden-kurulum",
+  "dosya": "clean_1.0.deb",
+  "dugme": "button1",
+  "dugme1": "Tekrar Yükle",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110637.64,
+  "adim": "03-yeniden-kurulum",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "",
+  "basari_bildirimi": true,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110648.21,
+  "adim": "04-yukseltme",
+  "dosya": "clean_2.0.deb",
+  "dugme": "button1",
+  "dugme1": "Versiyon Yükselt",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110667.33,
+  "adim": "04-yukseltme",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "",
+  "basari_bildirimi": true,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "2.0",
+  "dpkg": "ii |2.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110676.16,
+  "adim": "05-dusurme",
+  "dosya": "clean_1.0.deb",
+  "dugme": "button1",
+  "dugme1": "Versiyon Düşür",
+  "dpkg": "ii |2.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110691.46,
+  "adim": "05-dusurme",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "",
+  "basari_bildirimi": true,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110694.68,
+  "adim": "06-kaldirma",
+  "dosya": null,
+  "dugme": "button2",
+  "dugme1": "Tekrar Yükle",
+  "dpkg": "ii |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110708.06,
+  "adim": "06-kaldirma",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "",
+  "basari_bildirimi": true,
+  "dugme1": "Yükle",
+  "dugme2_etkin": false,
+  "kurulu_surum_etiketi": "Yüklü değil",
+  "dpkg": "kurulu-degil"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110717.4,
+  "adim": "07-basarisiz-kurulum",
+  "dosya": "postinst-fail_1.0.deb",
+  "dugme": "button1",
+  "dugme1": "Yükle",
+  "dpkg": "kurulu-degil"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110732.85,
+  "adim": "07-basarisiz-kurulum",
+  "wait_status": 25600,
+  "yardimci_cikis_kodu": 100,
+  "sayfa": "doneinfo",
+  "mesaj": "Tamamlanamadı !",
+  "basari_bildirimi": false,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "iF |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110742.39,
+  "adim": "08-yarim-kurulu-yeniden-kurulum",
+  "dosya": "clean_1.0.deb",
+  "dugme": "button1",
+  "dugme1": "Tekrar Yükle",
+  "dpkg": "iF |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110753.39,
+  "adim": "08-yarim-kurulu-yeniden-kurulum",
+  "wait_status": 25600,
+  "yardimci_cikis_kodu": 100,
+  "sayfa": "doneinfo",
+  "mesaj": "Tamamlanamadı !",
+  "basari_bildirimi": false,
+  "dugme1": "Tekrar Yükle",
+  "dugme2_etkin": true,
+  "kurulu_surum_etiketi": "1.0",
+  "dpkg": "iF |1.0"
+ },
+ {
+  "event": "basliyor",
+  "time": 1797110756.6,
+  "adim": "09-son-kaldirma",
+  "dosya": null,
+  "dugme": "button2",
+  "dugme1": "Tekrar Yükle",
+  "dpkg": "iF |1.0"
+ },
+ {
+  "event": "bitti",
+  "time": 1797110770.49,
+  "adim": "09-son-kaldirma",
+  "wait_status": 0,
+  "yardimci_cikis_kodu": 0,
+  "sayfa": "done",
+  "mesaj": "Tamamlanamadı !",
+  "basari_bildirimi": true,
+  "dugme1": "Yükle",
+  "dugme2_etkin": false,
+  "kurulu_surum_etiketi": "Yüklü değil",
+  "dpkg": "kurulu-degil"
+ },
+ {
+  "event": "tamam",
+  "time": 1797110773.57
+ }
+]

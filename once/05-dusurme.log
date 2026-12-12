@@ -1,0 +1,35 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Paket listeleri okunuyor...
+Bağımlılık ağacı oluşturuluyor...
+Durum bilgisi okunuyor...
+Aşağıdaki paketler otomatik olarak kurulmuş ve artık bu paketlere gerek duyulmuyor:
+  liborcus-0.18-0  liborcus-parser-0.18-0  python3-pyroute2
+Bu paketleri kaldırmak için 'apt autoremove' komutunu kullanın.
+
+DOWNGRADING:
+  pardus-pi-result-test
+
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+Summary:
+dlstatus:1:0.0000:Alınan dosya: 1 / 1
+  Upgrading: 0, Installing: 0, Downgrading: 1, Removing: 0, Not Upgrading: 0
+  Download size: 0 B / 824 B
+  Space needed: 0 B / 32,4 GB available
+
+dlstatus:1:100.0000:Alınan dosya: 1 / 1
+İndir: 1 /home/pardus/pi-lab/paketler/clean_1.0.deb pardus-pi-result-test all 1.0 [824 B]
+pmstatus:dpkg-exec:0.0000:dpkg çalıştırılıyor
+dpkg: uyarı: downgrading pardus-pi-result-test (2.0) to (1.0)
+(Veritabanı okunuyor ... (Veritabanı okunuyor ... 5%(Veritabanı okunuyor ... 10%(Veritabanı okunuyor ... 15%(Veritabanı okunuyor ... 20%(Veritabanı okunuyor ... 25%(Veritabanı okunuyor ... 30%(Veritabanı okunuyor ... 35%(Veritabanı okunuyor ... 40%(Veritabanı okunuyor ... 45%(Veritabanı okunuyor ... 50%(Veritabanı okunuyor ... 55%(Veritabanı okunuyor ... 60%(Veritabanı okunuyor ... 65%(Veritabanı okunuyor ... 70%(Veritabanı okunuyor ... 75%(Veritabanı okunuyor ... 80%(Veritabanı okunuyor ... 85%(Veritabanı okunuyor ... 90%(Veritabanı okunuyor ... 95%(Veritabanı okunuyor ... 100%(Veritabanı okunuyor ... 136742 dosya veya dizin kurulu durumda.)
+Paket açılacak: .../pi-lab/paketler/clean_1.0.deb ...
+pmstatus:pardus-pi-result-test:0.0000:pardus-pi-result-test (amd64) hazırlanıyor
+pmstatus:pardus-pi-result-test:20.0000:pardus-pi-result-test (amd64) paketi açılıyor
+Paket açılıyor: pardus-pi-result-test (2.0) üzerine (1.0) ...
+pmstatus:pardus-pi-result-test:40.0000:pardus-pi-result-test (amd64) kuruluyor
+pmstatus:dpkg-exec:40.0000:dpkg çalıştırılıyor
+Ayarlanıyor: pardus-pi-result-test (1.0) ...
+pmstatus:pardus-pi-result-test:40.0000:pardus-pi-result-test (amd64) paketini yapılandırmaya hazırlanılıyor
+pmstatus:pardus-pi-result-test:60.0000:pardus-pi-result-test (amd64) yapılandırılıyor
+pmstatus:pardus-pi-result-test:80.0000:pardus-pi-result-test (amd64) kuruldu

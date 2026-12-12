@@ -1,0 +1,10 @@
+test_apt_failure_is_returned_for_every_action (__main__.ActionsExitCode.test_apt_failure_is_returned_for_every_action) ... ok
+test_changed_package_file_keeps_code_3 (__main__.ActionsExitCode.test_changed_package_file_keeps_code_3) ... ok
+test_invalid_arguments_keep_code_2 (__main__.ActionsExitCode.test_invalid_arguments_keep_code_2) ... ok
+test_lock_failure_keeps_code_1_and_does_not_start_apt (__main__.ActionsExitCode.test_lock_failure_keeps_code_1_and_does_not_start_apt) ... ok
+test_successful_apt_commands_exit_successfully (__main__.ActionsExitCode.test_successful_apt_commands_exit_successfully) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.248s
+
+OK
