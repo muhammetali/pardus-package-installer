@@ -9,7 +9,7 @@ test_local_archive_error_is_not_a_connection_error (__main__.ErrorLabelTests.tes
 FAIL: test_local_archive_error_is_not_a_connection_error (__main__.ErrorLabelTests.test_local_archive_error_is_not_a_connection_error)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/home/pardus/pi-lab/pi-error-label-test.py", line 89, in test_local_archive_error_is_not_a_connection_error
+  File "/home/pardus/pi-lab/pi-error-label-test.py", line 88, in test_local_archive_error_is_not_a_connection_error
     self.assertEqual(self.finish(UNPACK_ERROR, APT_FAILED), module._("Not Completed !"))
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: 'Bağlantı Hatası !' != 'Tamamlanamadı !'
@@ -18,6 +18,6 @@ AssertionError: 'Bağlantı Hatası !' != 'Tamamlanamadı !'
 
 
 ----------------------------------------------------------------------
-Ran 3 tests in 2.405s
+Ran 3 tests in 2.497s
 
 FAILED (failures=1)

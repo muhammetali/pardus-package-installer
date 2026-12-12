@@ -1,7 +1,7 @@
 """Gerçek GTK arayüzünde hata etiketi testleri; APT ve yetkili yardımcı çalıştırılmaz.
 
 Dosya çakışması ve indirme hatası satırları Pardus 25.2'de (apt 3.0.4, tr_TR)
-gerçek işlemlerden alındı (yalnız dizin adı kısaltıldı). Kilit satırı temsilîdir;
+gerçek işlemlerde yardımcının stderr akışından alındı (yalnız dizin adı kısaltıldı). Kilit satırı temsilîdir;
 o sınıflandırmanın değişmediğini denetleyen kontroldür.
 Kullanım: python3 error_label.py <kaynak-kökü>   (src/ ve ui/ içeren dizin)
 """
@@ -20,7 +20,6 @@ from gi.repository import Gtk, GLib, Gio
 
 APT_FAILED = 100 << 8  # GLib çocuk izleyicisinin verdiği ham durum: çıkış kodu 100
 UNPACK_ERROR = (
-    "dpkg: /home/pardus/paketler/overlap_1.0.deb arşivi işlenirken sorun yaşandı (--unpack):\n",
     "pmerror:/home/pardus/paketler/overlap_1.0.deb:20.0000:trying to overwrite "
     "'/usr/share/pardus-pi-result-test/marker', which is also in package pardus-pi-result-test (1.0)\n",
     "Error: Sub-process /usr/bin/dpkg returned an error code (1)\n",

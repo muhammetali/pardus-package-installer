@@ -45,15 +45,17 @@ Test paketleri (`scripts/fixtures.py`, `scripts/fixtures_label.py`):
 |---|---|---|
 | ![](0-resmi-0.7.1/02-dosya-cakismasi-masaustu.png) | ![](2-pr12-ve-etiket/02-dosya-cakismasi-masaustu.png) | ![](2-pr12-ve-etiket/03-indirme-hatasi-masaustu.png) |
 
-APT'nin iki durumda yazdığı ve arayüzün eşleştirdiği satırlar
-(`*/02-dosya-cakismasi.log`, `*/03-indirme-hatasi.log`):
+Arayüzün stderr akışında eşleştirdiği satırlar (`*/surucu.log`). İlki APT'nin
+`APT::Status-Fd=2` ile yazdığı dpkg hata durumu, ikincisi indirme hatası:
 
 ```
-dpkg: /home/pardus/pi-lab/paketler/overlap_1.0.deb arşivi işlenirken sorun yaşandı (--unpack):
 pmerror:/home/pardus/pi-lab/paketler/overlap_1.0.deb:20.0000:trying to overwrite '/usr/share/pardus-pi-result-test/marker', which is also in package pardus-pi-result-test (1.0)
 
 Error: http://depo.pardus.org.tr/pardus/pool/main/h/hello/hello_2.10-5_amd64.deb alınamadı Bağlanılamadı depo.pardus.org.tr:http:
 ```
+
+dpkg'nin kendi `dpkg: ... arşivi işlenirken sorun yaşandı (--unpack):` satırı stdout
+akışından geliyor ve bu denetimden geçmiyor.
 
 Resmî 0.7.1'de 02. ve 03. adımlarda iki sezgi de çalışıyor: sürücü günlüğünde hem
 `connection error` hem `connection lost` satırı var (`0-resmi-0.7.1/surucu.log`).
